@@ -1,5 +1,3 @@
-# Panko
-
 This document explains how Panko works and its design choices.
 
 In short, Panko, is a serializer for ActiveRecord objects (it can't serialize any other object), which strives for high performance & simple API (which is inspired by ActiveModelSerializers).
